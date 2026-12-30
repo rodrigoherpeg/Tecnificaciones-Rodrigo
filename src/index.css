@@ -1,0 +1,4 @@
+@import "tailwindcss";
+:root{color-scheme:dark}
+body{background:#0d1b2a;color:#eef3f8}
+button{cursor:pointer}
